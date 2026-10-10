@@ -97,7 +97,7 @@ export default function Footer() {
             </li>
             <li className="flex gap-3 items-center">
               <Phone size={18} className="text-[var(--primary-gold)] shrink-0" />
-              <a href="tel:+919876543210" className="hover:text-[var(--primary-gold)] transition-colors">+91 94619 93069</a>
+              <a href="tel:+919876543210" className="hover:text-[var(--primary-gold)] transition-colors">+91 9999999999</a>
             </li>
             <li className="flex gap-3 items-center">
               <Mail size={18} className="text-[var(--primary-gold)] shrink-0" />
